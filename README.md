@@ -10,10 +10,3 @@ Projekt mi je zanimiv predvsem zato, ker gre za profesionalno orodje, ki ga vsak
 3. Elementi GitHuba, ki jih projekt uporablja
 Ker gre za ogromen projekt z več tisoč sodelujočimi, uporablja skoraj vse napredne funkcionalnosti GitHuba:
 
-Commits (potrditve sprememb): Projekt ima več kot 130.000 commitov. Vsaka najmanjša sprememba kode, popravek hrošča ali posodobitev dokumentacije je natančno zabeležena s sporočilom, avtorjem in časom spremembe.
-
-Issues (prijave napak in predlogi): V zavihku Issues je več tisoč odprtih in več sto tisoč zaprtih tem. Uporabniki tam prijavljajo hrošče (bugs), predlagajo nove funkcije (feature requests) in razpravljajo o izboljšavah. Ekipa uporablja oznake (labels), kot so bug, feature-request ali verified, za lažje razvrščanje.
-
-Branches (veje): Poleg glavne veje (main), kjer je najnovejša stabilna razvojna koda, razvijalci za vsako novo funkcijo ali večji popravek ustvarijo ločeno vejo (npr. release/1.95 za posamezne mesečne izdaje), da ne pokvarijo delujoče verzije programa.
-
-Pull Requests (zahteve za združitev): Ko zunanji razvijalec ali član ekipe napiše novo kodo ali odpravi napako, odpre Pull Request (PR). Preden se koda združi v glavno vejo, jo pregledajo drugi razvijalci (code review), avtomatski testi pa preverijo, ali koda deluje brez napak.
